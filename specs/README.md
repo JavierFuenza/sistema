@@ -24,3 +24,4 @@ Salió de probar los primeros cuatro con Haiku.
 - Validar todo nombre o ruta que después se use en el disco.
 - Decir qué hacer con lo que falta, lo vacío y el código de ejemplo de `cargo new`.
 - Probar el spec con una solución propia antes de entregarlo.
+- Fijar la versión de Rust: la de Buildroot es la 1.82.
