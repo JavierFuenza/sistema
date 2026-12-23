@@ -10,6 +10,10 @@ Cada archivo es una sola funcionalidad de MurtaOS, con sus pruebas.
 | 3.02 | [3.02-avisos-bateria.md](3.02-avisos-bateria.md) | nada |
 | 3.06 | [3.06-registro.md](3.06-registro.md) | nada |
 | 5.06 | [5.06-reconexion.md](5.06-reconexion.md) | nada |
+| 5.08 | [5.08-guia-robo.md](5.08-guia-robo.md) | nada |
+| 5.03 | [5.03-hora.md](5.03-hora.md) | nada |
+| 5.01 | [5.01-estado-red.md](5.01-estado-red.md) | nada |
+| 3.03 | [3.03-brillo.md](3.03-brillo.md) | nada |
 
 ## Al escribir un spec nuevo
 
