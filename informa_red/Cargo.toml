@@ -1,0 +1,13 @@
+[package]
+name = "informa_red"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.82"
+
+[dependencies]
+estado_red = { path = "../estado_red" }
+libc = "0.2"
+
+[[bin]]
+name = "murta-red"
+path = "src/main.rs"
